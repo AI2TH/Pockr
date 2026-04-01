@@ -63,7 +63,7 @@ echo '--- Step 1: Scaffold fresh Flutter project ---'
 flutter create \
     --no-pub \
     --project-name pockr \
-    --org com.example.dockerapp \
+    --org com.ai2th \
     --platforms android \
     /tmp/workspace
 
