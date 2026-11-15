@@ -1,3 +1,5 @@
+> **Archived: merged into Linxr.** Pockr's Docker features now live in the **Containers** tab of [Linxr](https://github.com/AI2TH/Linxr). This repository is kept for reference.
+
 # Pockr — Docker on Android
 
 Run Docker containers on a non-rooted Android device — no Termux, no root, one APK.
